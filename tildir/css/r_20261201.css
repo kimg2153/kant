@@ -1,0 +1,186 @@
+html {
+
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: "Malgun Gothic", "Apple Gothic";
+    background-color: #728E6D;
+    color: #FFF2B4;
+}
+
+.main_page {
+    display: grid;
+    width: 100%;
+    max-width: 1920px;
+    min-height: 100dvh;
+    margin: 0 auto;
+    padding: 0;
+    grid-template-columns: 200px 1fr 150px;
+    grid-template-rows: auto 1fr auto;
+    grid-template-areas:
+        "header header header"
+        "nav main aside"
+        "footer footer footer";
+    gap: 10px;
+}
+
+.u_header {
+    grid-area: header;
+    position: sticky;
+    top: 0;
+    z-index: 999;
+    background-color: #15370D;
+    /* text-align: center; */
+}
+
+nav {
+    width: 800px;
+}
+
+nav a {
+    color: #E5CD82;
+    text-decoration: none;
+}
+
+nav a:hover {
+    text-decoration: underline;
+    color: #728E6D;
+}
+
+.u_main {
+    grid-area: main;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+.u_main section {
+    scroll-margin-top: 150px;
+}
+
+.u_name {
+    font-size: 40px;
+    font-weight: bold;
+}
+
+.u_small {
+    font-size: 25px;
+    line-height: 15px;
+}
+
+.onbox {
+    display: flex;
+
+}
+
+.u_nav_set,
+.info_val {
+    font-size: 20px
+}
+
+.info_val {
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: 150px 1fr;
+    gap: 20px;
+}
+
+.info_val>div:first-child {
+    grid-column: 1 / -1;
+}
+
+
+.on_font {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+
+.onleft {
+    left: 50%;
+    transform: translateX(-50%);
+    position: relative;
+}
+
+input:focus,
+textarea:focus {
+    outline: none;
+}
+
+
+.u_main>section:not(:last-of-type) {
+    border-bottom: 2px solid;
+    font-size: 20px;
+}
+
+.form_div {
+    font-size: 20px;
+    position: relative;
+    left: 5%;
+    padding-bottom: 5px;
+}
+
+section>div {
+    width: 800px;
+}
+
+
+#nickname,
+#first_view,
+#fight_msg {
+    appearance: none;
+    border: 1px solid #ccc;
+    background-color: #E5CD82;
+    width: 400px;
+    height: 30px;
+    border-radius: 5px;
+    box-shadow: none;
+    outline: none;
+}
+
+#fight_msg {
+    height: 50px;
+}
+
+button {
+    width: 150px;
+    height: 50px;
+    font-size: 25px;
+    font-weight: bold;
+    background-color: #E5CD82;
+    border-radius: 50px;
+    color: peru;
+    border: 0px;
+    box-shadow: none;
+    cursor: pointer;
+}
+
+.ck_box_set {
+    background-color: #E5CD82;
+    width: 400px;
+    height: 50px;
+    line-height: 50px;
+    text-align: justify;
+}
+
+.ck_box_set label {
+    color: #15370D;
+}
+
+label[for="st_ck_box"] {
+    cursor: pointer;
+}
+
+input[type="checkbox"] {
+    accent-color: #5B6E2C;
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+    vertical-align: middle;
+}
